@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Buscaminas</string>
+
+    <!-- Textos del juego -->
+    <string name="game_title">🚩 Buscaminas</string>
+    <string name="difficulty_label">Dificultad:</string>
+    <string name="mines_count">Minas: %1$d</string>
+    <string name="reset_button">🔄 Reiniciar</string>
+
+    <!-- Niveles de dificultad -->
+    <string name="difficulty_easy">Fácil (9x9, 10 minas)</string>
+    <string name="difficulty_medium">Medio (16x16, 40 minas)</string>
+    <string name="difficulty_hard">Difícil (16x30, 99 minas)</string>
+
+    <!-- Mensajes del juego -->
+    <string name="game_won_title">¡Victoria!</string>
+    <string name="game_won_message">¡Felicidades! Has ganado</string>
+    <string name="game_lost_title">Derrota</string>
+    <string name="game_lost_message">Game Over</string>
+    <string name="new_game">Nuevo Juego</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Instrucciones -->
+    <string name="instructions_title">Instrucciones:</string>
+    <string name="instructions_text">• Toca para revelar una casilla\n• Mantén presionado para colocar/quitar bandera 🚩\n• Evita las minas 💣</string>
+
+    <!-- Emojis y símbolos -->
+    <string name="flag_emoji">🚩</string>
+    <string name="mine_emoji">💣</string>
+    <string name="reset_emoji">🔄</string>
+</resources>

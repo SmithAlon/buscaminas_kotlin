@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales del tema (estilo Google) -->
+    <color name="purple_200">#7F2EE2</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores del juego (tema gris de Google) -->
+    <color name="background_color">#FFF5F5F5</color>
+
+    <!-- Colores de texto -->
+    <color name="primary_text">#FF212121</color>
+    <color name="secondary_text">#FF757575</color>
+    <color name="tertiary_text">#FF9E9E9E</color>
+
+    <!-- Colores de botones y elementos -->
+    <color name="accent_color">#FF1976D2</color>
+    <color name="button_background">#FF4285F4</color>
+    <color name="button_text">#FFFFFFFF</color>
+
+    <!-- Colores específicos del buscaminas -->
+    <color name="cell_hidden">#FFE0E0E0</color>
+    <color name="cell_revealed">#FFF5F5F5</color>
+    <color name="cell_mine">#FFFF5722</color>
+    <color name="cell_flag">#FFF44336</color>
+
+    <!-- Colores para los números -->
+    <color name="number_1">#FF2196F3</color>
+    <color name="number_2">#FF4CAF50</color>
+    <color name="number_3">#FFF44336</color>
+    <color name="number_4">#FF9C27B0</color>
+    <color name="number_5">#FF795548</color>
+    <color name="number_6">#FF00BCD4</color>
+    <color name="number_7">#FF000000</color>
+    <color name="number_8">#FF607D8B</color>
+
+    <!-- Colores de fondos y bordes -->
+    <color name="header_background">#FFFFFFFF</color>
+    <color name="grid_background">#FFE8E8E8</color>
+    <color name="footer_background">#FFFAFAFA</color>
+    <color name="border_color">#FFBDBDBD</color>
+</resources>
